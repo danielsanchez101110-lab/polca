@@ -1,0 +1,285 @@
+{
+  "currency": "clp",
+  "shipping": [
+    {
+      "name": "Región Metropolitana",
+      "amount": 3900,
+      "min": 2,
+      "max": 4
+    },
+    {
+      "name": "Regiones de Coquimbo a Los Lagos",
+      "amount": 5500,
+      "min": 5,
+      "max": 8
+    },
+    {
+      "name": "Regiones extremas",
+      "amount": 8500,
+      "min": 7,
+      "max": 10
+    },
+    {
+      "name": "Retiro en tienda (Providencia)",
+      "amount": 0,
+      "min": null,
+      "max": null
+    }
+  ],
+  "items": [
+    {
+      "id": "botin-ingles-napa-graneada-negra",
+      "name": "Botín inglés napa graneada negra",
+      "category": "Botines",
+      "price": 93800,
+      "listPrice": 134000,
+      "discount": 30,
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "image": "images/botin-ingles-napa-graneada-negra.jpg",
+      "description": "Clásico <strong>Botín Inglés Napa Graneada Negra</strong> estilo Chelsea, una elegancia sastrera con un diseño moderno y cómodo. Destaca por su cuero texturizado y un práctico elástico lateral de calce rápido.</p><p>Un imprescindible de invierno ideal para combinar con pantalones de tela, jeans, faldas o abrigos largos. Su cuero natural es medianamente resistente al agua, acompañándote con total seguridad en tus caminatas en días lluviosos por la ciudad.",
+      "details": [
+        "Capellada en cuero napa graneada negra",
+        "Forro interior cuero badana negro",
+        "Planta caucho negra antideslizante, taco y tapilla negra",
+        "Diseño estilo Chelsea con punta cuadrada",
+        "Plantillas con acolchado interno",
+        "Altura caña: 10,5 cm",
+        "Ajuste con elástico lateral",
+        "Altura: zapato plano con taco de 2 cm",
+        "Horma estándar"
+      ],
+      "notes": [
+        "Este par no tiene cambio ni devolución. Si tienes dudas antes de realizar tu compra, comunícate a nuestro Instagram <a href=\"https://www.instagram.com/polcazapateria/\" target=\"_blank\" rel=\"noopener\">@PolcaZapateria</a>.",
+        "Todos los zapatos Polca son diseñados y hechos en Chile. Nuestros zapatos son hechos a mano, por lo que pueden tener detalles, reflejando el trabajo artesanal y único de cada par."
+      ]
+    },
+    {
+      "id": "botin-ingles-napa-serpiente-tostado",
+      "name": "Botín inglés napa serpiente tostado",
+      "category": "Botines",
+      "price": 93800,
+      "listPrice": 134000,
+      "discount": 30,
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "image": "images/botin-ingles-napa-serpiente-tostado.jpg",
+      "description": "Clásico <strong>Botín Inglés de cuero Napa Serpiente Tostado</strong> estilo Chelsea, une elegancia sastrera con un diseño moderno y cómodo. Destaca por su cuero texturizado y un práctico elástico lateral de calce rápido.</p><p>Un imprescindible de invierno ideal para combinar con pantalones de tela, jeans, faldas o abrigos largos. Su cuero natural es medianamente resistente al agua, acompañándote con total seguridad en tus caminatas en días lluviosos por la ciudad.",
+      "details": [
+        "Capellada en cuero napa serpiente tostado",
+        "Forro interior cuero badana negra",
+        "Planta caucho negra antideslizante, taco y tapilla negra",
+        "Diseño estilo Chelsea animal print con punta cuadrada",
+        "Plantillas con acolchado interno",
+        "Altura caña 10,5 cm",
+        "Ajuste con elástico lateral",
+        "Altura: zapato plano con taco de 2 cm",
+        "Horma estándar"
+      ],
+      "notes": [
+        "Este par no tiene cambio ni devolución. Si tienes dudas antes de realizar tu compra, comunícate a nuestro Instagram <a href=\"https://www.instagram.com/polcazapateria/\" target=\"_blank\" rel=\"noopener\">@PolcaZapateria</a>.",
+        "Todos los zapatos Polca son diseñados y hechos en Chile. Nuestros zapatos son hechos a mano, por lo que pueden tener detalles, reflejando el trabajo artesanal y único de cada par."
+      ]
+    },
+    {
+      "id": "botin-ingles-napa-burdeo",
+      "name": "Botín inglés napa burdeo",
+      "category": "Botines",
+      "price": 93800,
+      "listPrice": 134000,
+      "discount": 30,
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "image": "images/botin-ingles-napa-burdeo.jpg",
+      "description": "Clásico <strong>Botín Inglés de cuero Napa Burdeo</strong> estilo Chelsea, une elegancia sastrera con un diseño moderno y cómodo. Destaca por el carácter de su cuero liso en tono rojo burdeo profundo y un práctico elástico lateral de calce rápido.</p><p>Un imprescindible de invierno ideal para combinar con pantalones de tela, jeans, faldas o abrigos largos en tonos neutros. Su cuero natural es medianamente resistente al agua, acompañándote con total seguridad en tus caminatas en días lluviosos por la ciudad.",
+      "details": [
+        "Capellada en cuero napa burdeo",
+        "Forro interior cuero badana negra",
+        "Planta caucho negra antideslizante, taco y tapilla negra",
+        "Diseño estilo Chelsea con punta cuadrada",
+        "Plantillas con acolchado interno",
+        "Altura caña 10,5 cm",
+        "Ajuste con elástico lateral",
+        "Altura: zapato plano con taco de 2 cm",
+        "Horma estándar"
+      ],
+      "notes": [
+        "Este par no tiene cambio ni devolución. Si tienes dudas antes de realizar tu compra, comunícate a nuestro Instagram <a href=\"https://www.instagram.com/polcazapateria/\" target=\"_blank\" rel=\"noopener\">@PolcaZapateria</a>.",
+        "Todos los zapatos Polca son diseñados y hechos en Chile. Nuestros zapatos son hechos a mano, por lo que pueden tener detalles, reflejando el trabajo artesanal y único de cada par."
+      ]
+    },
+    {
+      "id": "botin-chelsea-negro",
+      "name": "Botín Chelsea negro",
+      "category": "Botines",
+      "price": 89600,
+      "listPrice": 128000,
+      "discount": 30,
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "image": "images/botin-chelsea-negro.jpg",
+      "description": "<strong>Botín Chelsea</strong> en cuero napa negro. Planta con acolchado, punta redondeada y elástico. Clásicos, cómodos y casuales, perfectos para el día a día.",
+      "details": [
+        "Capellada: napa negra semibrillo",
+        "Forro interior cuero badana negro",
+        "Ajuste con elástico negro a la vista en ambos laterales",
+        "Plantillas con acolchado interno",
+        "Altura caña: 10 cm",
+        "Planta de caucho negra",
+        "Altura de planta: 3 cm",
+        "Horma ancha"
+      ],
+      "notes": [
+        "Este par no tiene cambio ni devolución. Si tienes dudas antes de realizar tu compra, comunícate a nuestro Instagram <a href=\"https://www.instagram.com/polcazapateria/\" target=\"_blank\" rel=\"noopener\">@PolcaZapateria</a>.",
+        "Todos los zapatos Polca son diseñados y hechos en Chile. Nuestros zapatos son hechos a mano, por lo que pueden tener detalles, reflejando el trabajo artesanal y único de cada par."
+      ]
+    },
+    {
+      "id": "botin-acordonado-reno-cafe-moro",
+      "name": "Botín acordonado reno café moro",
+      "category": "Botines",
+      "price": 88200,
+      "listPrice": 126000,
+      "discount": 30,
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "image": "images/botin-acordonado-reno-cafe-moro.jpg",
+      "description": "Textura suave, abrigo y comodidad para tus pies. Este botín de inspiración urbana y aire relajado complementa a la perfección cualquier look diario. Confeccionado en un riquísimo reno tono café moro, su diseño rescata las líneas de la clásica desert boot, adaptándose a tu pisada gracias a su plantilla acolchada y capellada de terminación gamuzada. Ideal para quienes buscan disfrutar del invierno con estilo y comodidad al caminar.",
+      "details": [
+        "Capellada en cuero Reno Café Moro",
+        "Forro interior cuero badana café moro",
+        "Planta de goma flexible",
+        "Plantilla ultra acolchada",
+        "Ajuste con cordones a tono",
+        "Altura de taco: 1,5 cm",
+        "Horma estándar"
+      ],
+      "notes": [
+        "Este par no tiene cambio ni devolución. Si tienes dudas antes de realizar tu compra, comunícate a nuestro Instagram <a href=\"https://www.instagram.com/polcazapateria/\" target=\"_blank\" rel=\"noopener\">@PolcaZapateria</a>.",
+        "Todos los zapatos Polca son diseñados y hechos en Chile. Nuestros zapatos son hechos a mano, por lo que pueden tener detalles, reflejando el trabajo artesanal y único de cada par."
+      ]
+    },
+    {
+      "id": "mocasin-abotinado-richato-burdeo",
+      "name": "Mocasín abotinado richato burdeo",
+      "category": "Zapatos",
+      "price": 89600,
+      "listPrice": 128000,
+      "discount": 30,
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "image": "images/mocasin-abotinado-richato-burdeo.jpg",
+      "description": "<strong>Mocasín tipo botín acordonado.</strong> Confeccionado en cuero richato burdeo y punta redonda. Planta de caucho ultra flexible y plantilla con acolchado extra para mayor comodidad.",
+      "details": [
+        "Capellada en cuero richato burdeo",
+        "Forro interior cuero badana natural",
+        "Planta de caucho burdeo",
+        "Ajuste con cordones",
+        "Altura total: 2,5 cm",
+        "Horma ancha"
+      ],
+      "notes": [
+        "Este par no tiene cambio ni devolución. Si tienes dudas antes de realizar tu compra, comunícate a nuestro Instagram <a href=\"https://www.instagram.com/polcazapateria/\" target=\"_blank\" rel=\"noopener\">@PolcaZapateria</a>.",
+        "Todos los zapatos Polca son diseñados y hechos en Chile. Nuestros zapatos son hechos a mano, por lo que pueden tener detalles, reflejando el trabajo artesanal y único de cada par."
+      ]
+    },
+    {
+      "id": "flat-acordonado-cebra",
+      "name": "Flat acordonado cebra",
+      "category": "Flats",
+      "price": 93800,
+      "listPrice": 134000,
+      "discount": 30,
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "image": "images/flat-acordonado-cebra.jpg",
+      "description": "<strong>Zapatos bajos acordonados.</strong> Fabricados en cuero estampado de cebra en tonos chocolate y tostado. De punta redondeada y planta con acolchado extra.</p><p>¡Flats para el día a día!",
+      "details": [
+        "Capellada: cuero estampado cebra",
+        "Forro interior cuero badana natural",
+        "Suela de neolite natural ultra resistente",
+        "Ajuste con cordón",
+        "Altura de taco: 2 cm",
+        "Tapilla de caucho",
+        "Horma estándar"
+      ],
+      "notes": [
+        "Este par no tiene cambio ni devolución. Si tienes dudas antes de realizar tu compra, comunícate a nuestro Instagram <a href=\"https://www.instagram.com/polcazapateria/\" target=\"_blank\" rel=\"noopener\">@PolcaZapateria</a>.",
+        "Todos los zapatos Polca son diseñados y hechos en Chile. Nuestros zapatos son hechos a mano, por lo que pueden tener detalles, reflejando el trabajo artesanal y único de cada par."
+      ]
+    },
+    {
+      "id": "flat-acordonado-leopardo",
+      "name": "Flat acordonado leopardo",
+      "category": "Flats",
+      "price": 93800,
+      "listPrice": 134000,
+      "discount": 30,
+      "sizes": [
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "image": "images/flat-acordonado-leopardo.jpg",
+      "description": "<strong>Zapatos bajos acordonados.</strong> Fabricados en cuero estampado de leopardo en tonos marfil, negro y tostado. De punta redondeada y planta con acolchado extra.</p><p>¡Flats para el día a día!",
+      "details": [
+        "Capellada: cuero estampado leopardo",
+        "Forro interior cuero badana natural",
+        "Suela de neolite natural ultra resistente",
+        "Ajuste con cordón",
+        "Altura de taco: 2 cm",
+        "Tapilla de caucho",
+        "Horma estándar"
+      ],
+      "notes": [
+        "Este par no tiene cambio ni devolución. Si tienes dudas antes de realizar tu compra, comunícate a nuestro Instagram <a href=\"https://www.instagram.com/polcazapateria/\" target=\"_blank\" rel=\"noopener\">@PolcaZapateria</a>.",
+        "Todos los zapatos Polca son diseñados y hechos en Chile. Nuestros zapatos son hechos a mano, por lo que pueden tener detalles, reflejando el trabajo artesanal y único de cada par."
+      ]
+    }
+  ]
+}
